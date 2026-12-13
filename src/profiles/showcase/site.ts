@@ -34,7 +34,7 @@ export const site = {
     { label: 'GitHub', href: 'https://github.com/42mustafatas33', icon: 'github' },
   ],
   homeHero: {
-    greeting: 'Merhaba, Ben Mustafa',
+    greeting: 'Dijital Ajandama Hoşgeldiniz',
     titleEn: 'Öğren & Paylaş',
     tagline: 'Bilgiyi en iyi öğrenmenin yolu onu başkasına anlatmaktır.',
     intro:
